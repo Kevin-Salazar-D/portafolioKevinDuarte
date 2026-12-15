@@ -1,6 +1,6 @@
 import React from "react";
-import techIcons from "../../information/icons.js";
-import "../../style/techCard.css";
+import techIcons from "../../../information/icons.js";
+import "../../../style/techCard.css";
 
 const CardInformation = ({
   title,

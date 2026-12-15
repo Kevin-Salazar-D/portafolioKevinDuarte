@@ -1,6 +1,44 @@
 const data = [
   {
     es: {
+      title: "Freshia",
+      description:
+        "Aplicación móvil con IA para la gestión de despensa y reducción del desperdicio de alimentos.",
+      aboutProject:
+        "Aplicación móvil multiplataforma diseñada para ayudar a las familias a administrar el inventario de alimentos en el hogar y reducir el desperdicio. Permite registrar productos de forma rápida mediante reconocimiento visual con inteligencia artificial a través de la cámara, organizar la despensa, monitorear fechas de caducidad en tiempo real y recibir notificaciones automáticas antes de que los alimentos se echen a perder. Cuenta con autenticación segura (incluyendo acceso con Google) y una experiencia fluida pensada para el uso diario.",
+      technicalChallenge:
+        "Al ser mi proyecto más grande, el reto principal fue diseñar y desarrollar una arquitectura distribuida de microservicios (API Gateway, autenticación, inventario, notificaciones e IA) y comunicar los servicios mediante eventos con Redis Streams. A nivel de backend, integré servicios en Node.js con TypeScript, Express, PostgreSQL y Prisma junto con un microservicio en Python (FastAPI) dedicado a la inferencia de IA. Además, representó un desafío técnico importante construir y etiquetar el dataset propio para entrenar un modelo de visión por computadora (YOLO) capaz de detectar alimentos reales del hogar, así como conectar todo el ecosistema con la aplicación móvil desarrollada en React Native (Expo y Zustand).",
+      typeApp: "Aplicación Móvil",
+    },
+    en: {
+      title: "Freshia",
+      description:
+        "AI-powered mobile application for pantry management and food waste reduction.",
+      aboutProject:
+        "Cross-platform mobile application designed to help households manage their food inventory and reduce waste. It allows users to quickly log products using AI-powered visual recognition via the camera, organize their pantry, track expiration dates in real time, and receive automated notifications before food spoils. It features secure authentication (including Google Sign-In) and a smooth user experience built for everyday use.",
+      technicalChallenge:
+        "As my largest project, the main challenge was designing and developing a distributed microservices architecture (API Gateway, auth, inventory, notifications, and AI) and communicating the services through events using Redis Streams. On the backend, I integrated Node.js services with TypeScript, Express, PostgreSQL, and Prisma alongside a Python (FastAPI) microservice dedicated to AI inference. Another major technical hurdle was building and labeling a custom dataset to train a computer vision model (YOLO) capable of recognizing real household food items, as well as connecting the entire ecosystem to the mobile app built with React Native (Expo and Zustand).",
+      typeApp: "Mobile Application",
+    },
+    img: "logoFreshia.webp",
+    imageModal: "image1Freshia.webp",
+    tags: [
+      "expo",
+      "ts",
+      "js",
+      "node",
+      "prisma",
+      "fastapi",
+      "postgresql",
+      "redis",
+      "zustand",
+    ],
+    linkRepo: "https://github.com/Kevin-Salazar-D/freshia-back-end",
+    gridCols: "span 2",
+    gridRows: "span 2",
+  },
+  {
+    es: {
       title: "Agencia de Viajes",
       description:
         "Aplicación web full-stack para la gestión de agencias de viajes.",
@@ -23,8 +61,8 @@ const data = [
     imageModal: "agenciaViajes1.webp",
     tags: ["react", "node", "css", "js", "mysql"],
     linkRepo: "https://github.com/Kevin-Salazar-D/back_end_agencia_viajes",
-    gridCols: "span 2",
-    gridRows: "span 2",
+    gridCols: "span 1",
+    gridRows: "span 3",
   },
 
   {

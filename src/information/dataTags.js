@@ -25,6 +25,8 @@ const dataTags = [
       { name: "React JS", icon: "react" },
       { name: "Redux Toolkit", icon: "redux" },
       { name: "Material UI", icon: "material" },
+      { name: "Expo", icon:"expo"},
+      {name: "Zustand", icon: "zustand"},
     ],
   },
   {
@@ -38,6 +40,11 @@ const dataTags = [
       { name: "MySQL", icon: "mysql" },
       { name: "Firebase", icon: "firebase" },
       { name: "SQLite", icon: "sqlite" },
+      {name: "PostgreSQL", icon: "postgresql"},
+      {name: "Redis", icon: "redis"},
+      {name: "Prisma", icon: "prisma"},
+      {name: "FastApi", icon: "fastapi"}
+
     ],
   },
   {

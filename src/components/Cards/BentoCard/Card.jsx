@@ -1,8 +1,7 @@
-import "../../style/card.css";
-import { FaGithub, FaExternalLinkAlt } from "react-icons/fa";
-import techIcons from "../../information/icons.js";
+import "../../../style/bentoCard.css";
+import techIcons from "../../../information/icons.js";
 
-const Card = ({
+const BentoCard = ({
   img,
   title,
   description,
@@ -57,7 +56,7 @@ const Card = ({
               // Evitamos que el click abra el modal
               onClick={(e) => e.stopPropagation()}
             >
-              <FaGithub />
+              <techIcons.github />
             </a>
             <a
               href={linkDemo}
@@ -67,7 +66,7 @@ const Card = ({
               // Evitamos que el click abra el modal
               onClick={(e) => e.stopPropagation()}
             >
-              <FaExternalLinkAlt />
+              <techIcons.link />
             </a>
           </div>
         </div>
@@ -76,4 +75,4 @@ const Card = ({
   );
 };
 
-export default Card;
+export default BentoCard;

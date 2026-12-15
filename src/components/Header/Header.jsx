@@ -8,7 +8,7 @@ import { useLanguage } from "../../context/LanguageContext.jsx";
 //importamos los textos
 import { texts } from "../../information/text.js";
 
-const Menu = () => {
+const Header = () => {
   const [menuOpen, setMenuOpen] = useState(false);
 
  
@@ -55,4 +55,4 @@ const Menu = () => {
   );
 };
 
-export default Menu;
+export default Header;
