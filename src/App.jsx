@@ -1,11 +1,12 @@
 import { useState } from "react";
 
 //componertes
-import Menu from "./components/menu/menu";
-import Card from "./components/Card/Card";
+import Header from "./components/Header/Header.jsx";
+import BentoCard from "./components/Cards/BentoCard/Card.jsx";
 import Modal from "./components/Modal/Modal.jsx";
-import CardInformation from "./components/CardInformation/CardInformation.jsx";
-import Footer from "./components/footer/footer.jsx";
+import CardInformation from "./components/Cards/CardInformation/CardInformation.jsx";
+import Footer from "./components/Footer/Footer.jsx";
+import ExperienceCard from "./components/Cards/ExperienceCard/ExperienceCard.jsx";
 
 import data from "./information/carData.js";
 import dataTags from "./information/dataTags.js";
@@ -43,15 +44,18 @@ function App() {
     setInformation([]);
   };
 
-  const traslateCV = (lang) =>{
-    const file = lang === "es" ? `cvv_Kevin_Duarte_Spanish.pdf` : `cvv_Kevin_Duarte_English.pdf`;
+  const traslateCV = (lang) => {
+    const file =
+      lang === "es"
+        ? `cvv_Kevin_Duarte_Spanish.pdf`
+        : `cvv_Kevin_Duarte_English.pdf`;
     return `${import.meta.env.BASE_URL}${file}`;
-  }
+  };
 
   return (
     <>
       <header>
-        <Menu />
+        <Header />
       </header>
 
       <main>
@@ -62,11 +66,7 @@ function App() {
             {renderText(traslateP.description)}
           </p>
 
-          <a
-            href={traslateCV(lang)}
-            download
-            className="btn-cv"
-          >
+          <a href={traslateCV(lang)} download className="btn-cv">
             {traslateP.dowloand} <icons.dowloand />
           </a>
 
@@ -96,43 +96,35 @@ function App() {
             >
               <icons.envelpo />
             </a>
+            <a
+              href="https://wa.me/523323777968"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn primary"
+              aria-label="WhatsApp"
+            >
+              <icons.whatsapp />
+            </a>
           </div>
         </section>
 
-        {/* SECCIÓN EXPERIENCIA */}
         <section id="experience" className="hero-experience">
-          <h2 className="section-title">{traslateE.title}</h2>
+  <h2 className="section-title">{traslateE.title}</h2>
 
-          <article className="experience-item">
-            <header className="experience-header">
-              <div className="company-info">
-                <img
-                  src={venteks}
-                  alt="Logo de Venteks"
-                  className="company-logo"
-                />
-                <div>
-                  <h3 className="job-title">{traslateE.role}</h3>
-                  <span className="company-name">{traslateE.company}</span>
-                </div>
-              </div>
-              <time className="experience-date">{traslateE.date}</time>
-            </header>
-
-            <div className="experience-details">
-              <ul>
-                {traslateE.activities.map((activity, i) => {
-                  return <li key={i}>{renderText(activity)}</li>;
-                })}
-              </ul>
-            </div>
-          </article>
-        </section>
+  {traslateE.items.map((exp, index) => (
+    <ExperienceCard
+      key={index}
+      urlImg={exp.image}
+      role={exp.role}
+      nameCompany={exp.company}
+      date={exp.date}
+      detailsExperience={exp.activities}
+    />
+  ))}
+</section>
         {/*Seccion de proyeectos */}
         <section id="projects" className="projects-section">
-          <h2 className="section-title">
-            {texts.projects[lang].title}
-          </h2>
+          <h2 className="section-title">{texts.projects[lang].title}</h2>
 
           <div className="bento-grid">
             {data.map((p, i) => {
@@ -147,7 +139,7 @@ function App() {
               };
 
               return (
-                <Card
+                <BentoCard
                   key={i}
                   img={p.img}
                   title={project.title}
@@ -178,12 +170,8 @@ function App() {
 
             <div className="about-container-details">
               <article>
-                <p>
-                 {renderText(traslateA.description)}
-                </p>
-                <p>
-                  {renderText(traslateA.description2)}
-                </p>
+                <p>{renderText(traslateA.description)}</p>
+                <p>{renderText(traslateA.description2)}</p>
               </article>
             </div>
           </div>
@@ -194,17 +182,16 @@ function App() {
           <h2 className="section-title">Skills</h2>
 
           <div className="tech-grid">
-  {dataTags.map((tech, index) => (
-    <CardInformation
-      key={index}
-      title={tech[lang].title}
-      icons={tech.icons}
-      gridCols={tech.gridCols}
-      gridRows={tech.gridRows}
-    />
-  ))}
-</div>
-
+            {dataTags.map((tech, index) => (
+              <CardInformation
+                key={index}
+                title={tech[lang].title}
+                icons={tech.icons}
+                gridCols={tech.gridCols}
+                gridRows={tech.gridRows}
+              />
+            ))}
+          </div>
         </section>
 
         <Modal
@@ -220,11 +207,7 @@ function App() {
         />
       </main>
       <Footer
-        title={
-          <>
-            {tralateF.title}
-          </>
-        }
+        title={<>{tralateF.title}</>}
         linkRepo="https://github.com/Kevin-Salazar-D"
         linkLinkedin="https://www.linkedin.com/in/kevin-salazar-40a523244/"
       />

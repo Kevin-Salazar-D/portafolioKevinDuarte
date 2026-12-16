@@ -1,4 +1,6 @@
 import { CgPresentation } from "react-icons/cg";
+import venteks from "../assets/venteks.webp";
+import krishnaLogo from "../assets/logoKrish.webp";
 
 export const texts = {
   menu: {
@@ -17,18 +19,19 @@ export const texts = {
       skills: "Skills",
     },
   },
-  presentation: {
+presentation: {
     es: {
       role: "Full Stack Developer",
       name: "Kevin Duarte",
       description: [
-        "Desarrollador de software con ",
-        { strong: "1 año de experiencia" },
-        " desarrollando aplicaciones web modernas con ",
-        { strong: "React" },
+        "Ingeniero en Desarrollo de Software enfocado en ",
+        { strong: "arquitecturas escalables (MVC y microservicios)" },
+        ", desarrollo ",
+        { strong: "web y móvil" },
         " y ",
-        { strong: "Node.js. " },
-        "Enfocado en buenas prácticas y código limpio",
+        { strong: "despliegue en producción" },
+        ". Construyo soluciones Full Stack con ",
+        { strong: "TypeScript, React, Node.js y Python." },
       ],
       dowloand: "Descargar CV",
     },
@@ -36,77 +39,129 @@ export const texts = {
       role: "Full Stack Developer",
       name: "Kevin Duarte",
       description: [
-        "Software developer with ",
-        { strong: "1 year of experience" },
-        " building modern web applications with  ",
-        { strong: "React" },
-        " and ",
-        { strong: "Node.js. " },
-        "Focused on good practices and clean code",
+        "Software Engineer focused on ",
+        { strong: "scalable architectures (MVC & microservices)" },
+        ", ",
+        { strong: "web & mobile" },
+        " development, and ",
+        { strong: "production deployment" },
+        ". I build Full Stack solutions with ",
+        { strong: "TypeScript, React, Node.js, and Python." },
       ],
-      dowloand: "Dowloand CV",
+      dowloand: "Download CV",
     },
   },
   experience: {
     es: {
       title: "Experiencia Profesional",
-      role: "Desarrollador Web Becario",
-      company: "Venteks",
-      date: "Sept. 2024 — Sept. 2025",
-      activities: [
-        [
-          "Desarrollo de interfaces con ",
-          { strong: "React, Redux Toolkit" },
-          " y Material UI, consumiendo APIs REST.",
-        ],
-        [
-          "Optimización y mantenimiento de código para mejorar el rendimiento y escalabilidad.",
-        ],
-        [
-          "Desarrollo backend con ",
-          { strong: "Node.js" },
-          " y Express bajo arquitectura ",
-          { strong: "MVC" },
-          ".",
-        ],
-        [
-          "Gestión de bases de datos ",
-          { strong: "MySQL" },
-          " y ",
-          { strong: "Firebase" },
-          ", con documentación en Swagger.",
-        ],
+      items: [
+        {
+          image: krishnaLogo,
+          role: "Desarrollador Full Stack",
+          company: "Krishna Consultores",
+          date: "Jul. 2026 — Actualidad",
+          activities: [
+            [
+              "Desarrollo de ",
+              { strong: "sitios web corporativos, landing pages y sistemas a medida" },
+              " para clientes de distintos sectores.",
+            ],
+            [
+              "Despliegue, configuración de dominios y administración de servidores en ",
+              { strong: "Hostinger y VPS" },
+              ".",
+            ],
+            [
+              "Levantamiento de requerimientos, propuestas técnicas y acompañamiento directo a clientes.",
+            ],
+          ],
+        },
+        {
+          image: venteks,
+          role: "Desarrollador Web Becario",
+          company: "Venteks",
+          date: "Sept. 2024 — Sept. 2025",
+          activities: [
+            [
+              "Desarrollo de interfaces con ",
+              { strong: "React, Redux Toolkit" },
+              " y Material UI, consumiendo APIs REST.",
+            ],
+            [
+              "Optimización y mantenimiento de código para mejorar el rendimiento y escalabilidad.",
+            ],
+            [
+              "Desarrollo backend con ",
+              { strong: "Node.js" },
+              " y Express bajo arquitectura ",
+              { strong: "MVC" },
+              ".",
+            ],
+            [
+              "Gestión de bases de datos ",
+              { strong: "MySQL" },
+              " y ",
+              { strong: "Firebase" },
+              ", con documentación en Swagger.",
+            ],
+          ],
+        },
       ],
     },
-
     en: {
       title: "Professional Experience",
-      role: "Web Developer Intern",
-      company: "Venteks",
-      date: "Sept. 2024 — Sept. 2025",
-      activities: [
-        [
-          "Development of interfaces with ",
-          { strong: "React, Redux Toolkit" },
-          " and Material UI, consuming REST APIs.",
-        ],
-        [
-          "Code optimization and maintenance to improve performance and scalability.",
-        ],
-        [
-          "Backend development with ",
-          { strong: "Node.js" },
-          " and Express under ",
-          { strong: "MVC" },
-          " architecture.",
-        ],
-        [
-          "Database management with ",
-          { strong: "MySQL" },
-          " and ",
-          { strong: "Firebase" },
-          ", documented using Swagger.",
-        ],
+      items: [
+        {
+          image: krishnaLogo,
+          role: "Full Stack Developer & Tech Lead",
+          company: "Krishna Consultores",
+          date: "Jul. 2026 — Present",
+          activities: [
+            [
+              "Development of ",
+              { strong: "corporate websites, landing pages, and custom software systems" },
+              " for clients across different industries.",
+            ],
+            [
+              "Deployment, domain configuration, and server management on ",
+              { strong: "Hostinger and VPS" },
+              ".",
+            ],
+            [
+              "Requirements gathering, technical proposals, and direct client onboarding.",
+            ],
+          ],
+        },
+        {
+          image: venteks,
+          role: "Web Developer Intern",
+          company: "Venteks",
+          date: "Sept. 2024 — Sept. 2025",
+          activities: [
+            [
+              "Development of interfaces with ",
+              { strong: "React, Redux Toolkit" },
+              " and Material UI, consuming REST APIs.",
+            ],
+            [
+              "Code optimization and maintenance to improve performance and scalability.",
+            ],
+            [
+              "Backend development with ",
+              { strong: "Node.js" },
+              " and Express under ",
+              { strong: "MVC" },
+              " architecture.",
+            ],
+            [
+              "Database management with ",
+              { strong: "MySQL" },
+              " and ",
+              { strong: "Firebase" },
+              ", documented using Swagger.",
+            ],
+          ],
+        },
       ],
     },
   },
@@ -124,29 +179,34 @@ export const texts = {
       viewCode: "View Code",
     },
   },
-  aboutMe: {
+ aboutMe: {
     es: {
       title: "Sobre Mí",
 
       description: [
         "Soy ",
-        { strong: "Desarrollador Full Stack con un año de experiencia" },
-        " en el desarrollo de aplicaciones web. ",
-        { strong: "Me considero una persona autodidacta" },
-        " a la que le gusta aprender sobre tecnología y todo lo relacionado con la programación.",
+        { strong: "Ingeniero en Desarrollo de Software" },
+        " enfocado en el desarrollo ",
+        { strong: "Full Stack" },
+        " de aplicaciones web y móviles. Me considero una persona ",
+        { strong: "autodidacta y curiosa" },
+        " a la que le apasiona entender cómo funcionan los sistemas y ",
+        { strong: "poner en práctica ese conocimiento" },
+        " para construir soluciones escalables",
       ],
 
       description2: [
-        "He trabajado principalmente como ",
-        { strong: "desarrollador web" },
-        ", pero me gusta usar más lenguajes de programación y no quedarme en un solo rubro, sino experimentar. ",
-        "Además del desarrollo web, he utilizado ",
-        { strong: "Java" },
-        ", ",
-        { strong: "C++" },
-        " y ",
+        "No me gusta quedarme en un solo lugar, sino explorar y aprender desde ",
+        { strong: "arquitecturas de microservicios y despliegue en servidores" },
+        " hasta el desarrollo móvil e ",
+        { strong: "inteligencia artificial" },
+        ". Además del ecosistema JavaScript/TypeScript, trabajo con ",
         { strong: "Python" },
-        ".",
+        ", ",
+        { strong: "Java" },
+        " y ",
+        { strong: "C++" },
+        ", buscando siempre nuevos retos técnicos que me hagan crecer.",
       ],
     },
 
@@ -155,23 +215,28 @@ export const texts = {
 
       description: [
         "I am a ",
-        { strong: "Full Stack Developer with one year of experience" },
-        " in web application development. ",
-        { strong: "I consider myself a self-taught person" },
-        " who enjoys learning about technology and everything related to programming.",
+        { strong: "Software Development Engineer" },
+        " focused on ",
+        { strong: "Full Stack" },
+        " web and mobile application development. I consider myself a ",
+        { strong: "self-taught and curious" },
+        " developer who loves understanding how systems work and ",
+        { strong: "putting that knowledge into practice" },
+        " to build scalable.",
       ],
 
       description2: [
-        "I have mainly worked as a ",
-        { strong: "web developer" },
-        ", but I enjoy using multiple programming languages and not limiting myself to a single area, but rather experimenting. ",
-        "In addition to web development, I have worked with ",
-        { strong: "Java" },
-        ", ",
-        { strong: "C++" },
-        " and ",
+        "I don't like staying in just one place; I enjoy exploring and learning everything from ",
+        { strong: "microservices architectures and server deployment" },
+        " to mobile development and ",
+        { strong: "artificial intelligence" },
+        ". Beyond the JavaScript/TypeScript ecosystem, I work with ",
         { strong: "Python" },
-        ".",
+        ", ",
+        { strong: "Java" },
+        ", and ",
+        { strong: "C++" },
+        ", always looking for new technical challenges to keep growing.",
       ],
     },
   },

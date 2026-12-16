@@ -1,4 +1,5 @@
 import { FaGithub, FaLinkedin, FaEnvelope } from "react-icons/fa";
+import icons from "../../information/icons.js";
 import "../../style/footer.css";
 
 const Footer = ({ title, linkRepo, linkLinkedin }) => {
@@ -12,15 +13,19 @@ const Footer = ({ title, linkRepo, linkLinkedin }) => {
 
         <div className="footer-links">
           <a href={linkRepo} target="_blank" rel="noreferrer">
-            <FaGithub />
+            <icons.github />
           </a>
 
           <a href={linkLinkedin} target="_blank" rel="noreferrer">
-            <FaLinkedin />
+            <icons.linkedin />
           </a>
 
           <a href="mailto:kevinyahirsalazar342@gmail.com">
-            <FaEnvelope />
+            <icons.envelpo />
+          </a>
+
+          <a href="https://wa.me/523323777968">
+            <icons.whatsapp />
           </a>
         </div>
 

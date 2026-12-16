@@ -18,6 +18,7 @@
 }
 
 .logo a {
+  text-decoration: none;
   background: linear-gradient(90deg, #ffffff 0%, rgb(68, 183, 250) 100%);
   
   -webkit-background-clip: text;
